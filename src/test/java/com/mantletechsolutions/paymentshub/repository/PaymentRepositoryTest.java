@@ -10,7 +10,8 @@ import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;
 import org.springframework.boot.jdbc.test.autoconfigure.AutoConfigureTestDatabase;
 import org.springframework.context.annotation.Import;
 import org.springframework.dao.DataIntegrityViolationException;
-import org.testcontainers.utility.TestcontainersConfiguration;
+import com.mantletechsolutions.paymentshub.TestcontainersConfiguration;
+
 
 import java.math.BigDecimal;
 import java.util.Optional;
